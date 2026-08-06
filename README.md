@@ -48,12 +48,12 @@ Currently exploring advanced topics in **VLSI design flow**, **SystemVerilog**, 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RATNAKUMAR16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=7AA2F7&text_color=A9B1D6" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=RATNAKUMAR16&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=7AA2F7&currStreakLabel=7AA2F7" alt="GitHub Streak" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RATNAKUMAR16&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=9D4EDD&text_color=F8FAFC&border_color=00E5FF" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=RATNAKUMAR16&hide_border=true&background=0D1117&ring=00E5FF&fire=FF9F1C&currStreakLabel=00E5FF&sideLabels=F8FAFC&sideNums=F8FAFC&currStreakNum=39FF14&dates=F8FAFC" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RATNAKUMAR16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=A9B1D6" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RATNAKUMAR16&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=F8FAFC&border_color=9D4EDD" alt="Top Languages" />
 </p>
 
 ---
@@ -114,7 +114,7 @@ Currently exploring advanced topics in **VLSI design flow**, **SystemVerilog**, 
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=RATNAKUMAR16&color=7AA2F7&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=RATNAKUMAR16&color=00E5FF&style=flat-square&label=Profile+Views)
 
 <br>
 
