@@ -72,6 +72,12 @@ The linked repositories contain educational implementations in Python, C, Java, 
 - [Flip-Flop Simulator](https://github.com/RATNAKUMAR16/digital-flip-flop-simulator)
 - [Boolean Simplifier](https://github.com/RATNAKUMAR16/digital-boolean-simplifier)
 
+### Analog Electronics Simulations
+- [Diode Characteristics Analysis](https://github.com/RATNAKUMAR16/diode-characteristics-analysis)
+- [Transistor Characteristics Analysis](https://github.com/RATNAKUMAR16/transistor-characteristics-analysis)
+- [Basic Amplifier Simulation](https://github.com/RATNAKUMAR16/basic-amplifier-simulation)
+- [Rectifier Circuit Analysis](https://github.com/RATNAKUMAR16/rectifier-circuit-analysis)
+
 ## Existing ECE Project Collections
 
 - [Analog, signals, Arduino/IoT, Verilog, and PCB learning projects](https://github.com/RATNAKUMAR16/Embedded-system-)
