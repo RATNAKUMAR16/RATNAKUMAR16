@@ -1,123 +1,69 @@
 <div align="center">
 
-# 👋 Hi, I'm **P RATNA KUMAR**
+# P. Ratna Kumar
 
-### 🎓 Electronics and Communication Engineering (ECE) Student  
-**Embedded Systems | VLSI Design | IoT | Digital Electronics | Verilog**
+**B.Tech · Electronics and Communication Engineering · GMR Institute of Technology**
 
-[![Email](https://img.shields.io/badge/Email-ratnakumarponnada71%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ratnakumarponnada71@gmail.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@RATNAKUMAR16293-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/RATNAKUMAR16293)
-[![Portfolio](https://img.shields.io/badge/Portfolio-codedex.io-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://www.codedex.io/)
-
-**Keywords:** ECE Student • Embedded Systems Engineer • VLSI • Verilog • IoT Developer • Arduino • ESP32 • Digital Design • Signal Processing • PCB Design
+[![GitHub](https://img.shields.io/badge/GitHub-RATNAKUMAR16-181717?style=flat&logo=github)](https://github.com/RATNAKUMAR16)
 
 </div>
 
----
+## Professional Introduction
 
-### 🚀 About Me — Electronics & Communication Engineering Student
+I am P. Ratna Kumar, with a B.Tech background in Electronics and Communication Engineering at GMR Institute of Technology (GMRIT). This profile documents my programming practice and ECE learning projects, with clear notes on implementation, requirements, and validation.
 
-I am a dedicated **Electronics and Communication Engineering (ECE)** student specializing in **Embedded Systems**, **VLSI Design**, **Internet of Things (IoT)**, and **Digital Electronics**.
+## About Me
 
-I build practical hardware projects using **Arduino**, **ESP32**, **Verilog**, and microcontrollers. My work focuses on turning theoretical concepts from Signals & Systems, Communication Systems, and Digital Design into real working prototypes.
+I am building a structured portfolio that connects programming fundamentals with electronics and communication engineering concepts. Project documentation distinguishes software simulation from physical hardware testing; no hardware results are claimed unless explicitly measured and documented.
 
-Currently exploring advanced topics in **VLSI design flow**, **SystemVerilog**, **real-time embedded systems (FreeRTOS)**, and **low-power IoT solutions**.
+## Education
 
----
+- **Degree:** B.Tech
+- **Branch:** Electronics and Communication Engineering (ECE)
+- **Institution:** GMR Institute of Technology (GMRIT)
 
-### 🛠️ Technical Skills (SEO Optimized)
+## Technical Skills and Programming Languages
 
-**Core Electronics & Communication Engineering**  
-`Electronics and Communication Engineering` `Digital Electronics` `Signals and Systems` `Communication Systems` `VLSI Design` `PCB Design` `Microprocessors` `Microcontrollers`
+This portfolio covers practice and educational implementations in:
 
-**Embedded Systems & IoT**  
-`Embedded Systems` `Arduino` `ESP32` `IoT` `Internet of Things` `FreeRTOS` `Embedded C` `Firmware Development`
+- **Python** — programming fundamentals, data handling, visualization, and engineering calculations
+- **C** — fundamentals, pointers, data structures, and embedded-oriented exercises
+- **Java** — object-oriented programming, collections, and practical applications
+- **MATLAB** — matrices, signals, transforms, and communication-system simulations
 
-**Hardware Description & Digital Design**  
-`Verilog` `SystemVerilog` `Digital Design` `FPGA` `HDL`
+The repositories document what each example demonstrates; their presence does not imply professional experience or a particular proficiency level.
 
-**Programming & Tools**  
-`C` `Python` `MATLAB` `Scilab` `Git` `Linux` `VS Code`
+## Electronics and Communication Engineering
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,arduino,linux,git,vscode&theme=dark" alt="Tech Stack Icons" />
-</p>
+Planned and documented study areas include digital and analog electronics, signals and systems, communication systems, embedded systems, Arduino and IoT, Verilog-based digital design, and PCB documentation. Software simulations are labeled as simulations and are not substitutes for validated hardware measurements.
 
----
+## Tools and Technologies
 
-### 📊 GitHub Analytics
+Git, GitHub, Markdown, GitHub Actions, Python, C, Java, MATLAB-compatible scripts, and lightweight command-line testing. Tool-specific requirements are stated in each project.
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RATNAKUMAR16&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=9D4EDD&text_color=F8FAFC&border_color=00E5FF" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=RATNAKUMAR16&hide_border=true&background=0D1117&ring=00E5FF&fire=FF9F1C&currStreakLabel=00E5FF&sideLabels=F8FAFC&sideNums=F8FAFC&currStreakNum=39FF14&dates=F8FAFC" alt="GitHub Streak" />
-</p>
+## Featured Projects
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RATNAKUMAR16&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=F8FAFC&border_color=9D4EDD" alt="Top Languages" />
-</p>
+Project links will be added as the implementations are published and checked. See the [ECE learning roadmap](https://github.com/RATNAKUMAR16/ece-learning-roadmap) for the beginner-to-advanced progression.
 
----
+## GitHub Statistics
 
-### 🌟 Featured ECE & Embedded Projects
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=RATNAKUMAR16&show_icons=true&hide_border=true)
 
-| Project | Description | Tech Stack | Status |
-|:--------|:------------|:-----------|:------:|
-| **[Arduino Projects](https://github.com/RATNAKUMAR16/Arduino)** | Arduino based electronic systems, sensor interfacing and control projects for Embedded Systems learning | Arduino, C++, Embedded Systems | ✅ |
-| **[Arduino Experiments](https://github.com/RATNAKUMAR16/Arduino-)** | Extended Arduino projects and practical applications in IoT and automation | Arduino, Embedded C | ✅ |
-| **[Embedded Systems](https://github.com/RATNAKUMAR16/Embedded-system)** | Microcontroller based embedded system designs for real-world applications | Embedded Systems, Microcontrollers | ✅ |
-| **[Embedded Systems Advanced](https://github.com/RATNAKUMAR16/Embedded-system-)** | Additional embedded system implementations and IoT prototypes | Embedded C, IoT | ✅ |
-| **[ECE Mini Projects](https://github.com/RATNAKUMAR16/RATNAKUMAR16-ece-mini-projects)** | Practical mini projects covering Digital Electronics, Communication and Embedded concepts | ECE, Hardware, Software | ✅ |
-| **[ECE Learning Hub](https://github.com/RATNAKUMAR16/ece-learning-hub)** | Learning resources, notes and projects for Electronics and Communication Engineering students | ECE Education | 🔧 |
+## Contribution Activity
 
----
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=RATNAKUMAR16&hide_border=true)
 
-### 🏆 Academic Highlights — ECE Student
+## Current Learning
 
-- Strong academic performance in core **Electronics and Communication Engineering** subjects
-- Hands-on experience in **Digital Electronics**, **Signals & Systems**, **Communication Systems** and **VLSI**
-- Multiple laboratory projects in **Embedded Systems** and digital design
-- Solid foundation in circuit theory, electromagnetic theory and microprocessor architecture
+Developing a progression of small, testable exercises in the four listed programming languages and core ECE topics. Each published project will identify its learning level and include reproducible execution steps where practical.
+
+## Future Goals
+
+- Build a clear beginner-to-advanced ECE and programming portfolio.
+- Strengthen fundamentals through small, reproducible implementations.
+- Document assumptions, limitations, and validation evidence for every project.
+- Expand projects as skills and verified results develop.
 
 ---
 
-### 📚 Currently Learning
-
-- Advanced **VLSI Design** and Physical Design Flow
-- **SystemVerilog** for design and verification
-- **FreeRTOS** and Real-Time Embedded Systems
-- RF Circuit Design and Communication Hardware
-- Signal Processing using **MATLAB** and Python
-
----
-
-### 🎯 Career Goals
-
-- Become a skilled **Embedded Systems** / **Firmware** / **VLSI** engineer
-- Build production-ready **IoT** and low-power embedded solutions
-- Contribute to open-source hardware and ECE educational projects
-- Gain industry experience in semiconductor design or embedded product development
-
----
-
-### 📫 Connect with Me
-
-- 📧 **Email**: ratnakumarponnada71@gmail.com
-- 🐦 **Twitter/X**: [@RATNAKUMAR16293](https://twitter.com/RATNAKUMAR16293)
-- 🌐 **Portfolio**: [codedex.io](https://www.codedex.io/)
-- 💼 LinkedIn: *(add your LinkedIn profile link)*
-
----
-
-<div align="center">
-
-**Electronics and Communication Engineering Student | Embedded Systems | VLSI | IoT | Digital Design**
-
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=RATNAKUMAR16&color=00E5FF&style=flat-square&label=Profile+Views)
-
-<br>
-
-*Passionate ECE student building the future of Embedded Systems and VLSI*
-
-</div>
+*Portfolio content is educational. Simulations and source code do not claim physical prototypes, measured performance, or certification unless evidence is included in the relevant repository.*
