@@ -45,15 +45,24 @@ The linked repositories contain educational implementations in Python, C, Java, 
 - [Matrix Calculator](https://github.com/RATNAKUMAR16/c-matrix-calculator)
 - [Number System Converter](https://github.com/RATNAKUMAR16/c-number-system-converter)
 
-### Java
-- [Student Management](https://github.com/RATNAKUMAR16/java-student-management)
-- [Banking Ledger Simulation](https://github.com/RATNAKUMAR16/java-banking-application)
-- [Library Management](https://github.com/RATNAKUMAR16/java-library-management)
-- [Employee Management](https://github.com/RATNAKUMAR16/java-employee-management)
-- [Swing Calculator](https://github.com/RATNAKUMAR16/java-calculator-gui)
-- [Inventory Management](https://github.com/RATNAKUMAR16/java-inventory-management)
-- [OOP Demonstration](https://github.com/RATNAKUMAR16/java-oop-demonstration)
-- [Data Structures and Algorithms](https://github.com/RATNAKUMAR16/java-dsa-collection)
+### Java & Spring Boot Backend
+#### Core & Advanced Java
+- [Java Core & Advanced Labs](https://github.com/RATNAKUMAR16/java-core-and-advanced-labs) — Strings, custom exceptions, generics, collections, streams, concurrency, JDBC/H2 (MySQL mode), TCP sockets, Maven & Gradle
+- [Student Management](https://github.com/RATNAKUMAR16/java-student-management) — Maven, JUnit 5, CLI & CSV persistence *(upgrade PR open)*
+- [Banking Ledger Simulation](https://github.com/RATNAKUMAR16/java-banking-application) — Multi-account transfers & immutable ledger *(upgrade PR open)*
+- [Library Management](https://github.com/RATNAKUMAR16/java-library-management) — Borrowers, due dates, overdue list & fines *(upgrade PR open)*
+- [Employee Payroll & Management](https://github.com/RATNAKUMAR16/java-employee-management) — `BigDecimal` payroll engine & payslips *(upgrade PR open)*
+- [Inventory Management](https://github.com/RATNAKUMAR16/java-inventory-management) — Stock adjustments, low-stock & category queries *(upgrade PR open)*
+- [Expense Tracker](https://github.com/RATNAKUMAR16/java-expense-tracker) — `BigDecimal`, Stream API category totals & CSV persistence
+- [Quiz Application](https://github.com/RATNAKUMAR16/java-quiz-application) — Immutable quiz engine with bounds validation & JUnit 5
+- [Swing Calculator](https://github.com/RATNAKUMAR16/java-calculator-gui) — Swing UI + testable `CalculatorEngine` *(upgrade PR open)*
+- [OOP Demonstration](https://github.com/RATNAKUMAR16/java-oop-demonstration) — Interfaces, records, polymorphism & overloading *(upgrade PR open)*
+- [Data Structures and Algorithms](https://github.com/RATNAKUMAR16/java-dsa-collection) — Stack, queue, singly linked list, merge sort & binary search *(upgrade PR open)*
+
+#### Spring Boot 3 REST APIs
+- [Task Management API](https://github.com/RATNAKUMAR16/task-management-api) — Spring Boot 3, JPA/H2, Validation, SLF4J, Spring Security, JWT & MockMvc
+- [E-Commerce Backend API](https://github.com/RATNAKUMAR16/ecommerce-backend-api) — Spring Boot 3, Products, stock-safe purchase API, JPA/H2 & MockMvc
+- [Job Portal Backend API](https://github.com/RATNAKUMAR16/job-portal-backend-api) — Spring Boot 3, Job postings, location filtering, JPA/H2 & MockMvc
 
 ### MATLAB
 - [Signal Analysis](https://github.com/RATNAKUMAR16/matlab-signal-analysis)
